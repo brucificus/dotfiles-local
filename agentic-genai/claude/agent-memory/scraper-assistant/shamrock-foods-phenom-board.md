@@ -16,4 +16,4 @@ Liveness / JD extraction:
 
 GOTCHA: WebFetch on a Phenom job URL can return a FALSE "position has been filled" for a job that is actually OPEN (confirmed 2026-08-28 on SENIO011461 — WebFetch said filled, live unattached browser showed Apply Now + full JD). Always corroborate a WebFetch "filled" with a real browser render before calling it CLOSED.
 
-Attached CDP session (port 9222) renders jobs.shamrockfoods.com body as EMPTY (CSP/extension block, per [[attached-session-csp-blocking]]) but ld+json script tags are still readable via eval. For visible-DOM confirmation use an unattached `playwright-cli -s=<name> open` browser (plain chromium channel; `--browser=chrome` not installed on this machine).
+Attached CDP session (port 9222) renders jobs.shamrockfoods.com body as EMPTY (CSP/extension block, per [[attached-session-csp-blocking]]) but ld+json script tags are still readable via eval. For visible-DOM confirmation use an unattached `playwright-cli -s=<name> open` browser.

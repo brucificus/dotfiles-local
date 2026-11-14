@@ -5,7 +5,7 @@ metadata:
   type: reference
 ---
 
-careers.thetradedesk.com/jobs is a self-hosted job board (Craft CMS: `/cpresources/.../htmx.min.js`; server-rendered, no third-party ATS chrome). Renders fine in the attached authenticated session — no CSP block.
+careers.thetradedesk.com/jobs is a self-hosted job board (Craft CMS: `/cpresources/.../htmx.min.js`; server-rendered, no third-party ATS UI). Renders fine in the attached authenticated session — no CSP block.
 
 - Listing URL: `careers.thetradedesk.com/jobs`. Filters: free-text `?q=<term>` (title/team weighted, does NOT index JD body reliably — searching "C#"/".NET"/"remote" returns junk or 0), `?page=N` (10/job page). Checkbox params `category[]=software-engineering`, `locations[]`, `type[]` exist in the form but do NOT filter via URL query — must click the htmx checkboxes.
 - Detail URL: `careers.thetradedesk.com/jobs/<id>/<slug>`. Shows POSTED date, Location, Requisition ID (REQ-####), full JD. Salary range NOT shown in visible page text.

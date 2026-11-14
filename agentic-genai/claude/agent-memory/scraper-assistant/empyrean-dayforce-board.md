@@ -9,7 +9,7 @@ Empyrean (a.k.a. Empyrean Benefit Solutions), benefits admin / Health & Welfare 
 
 Live ATS: `https://jobs.dayforcehcm.com/en-US/empyrean/CANDIDATEPORTAL`
 - Reached via goempyrean.com/company/careers "open positions" link.
-- CSP-blocked in attached Edge/Brave (33 console errors, blank) -> use unattached/clean browser. See [[attached-session-csp-blocking]].
+- CSP-blocked in attached (33 console errors, blank) -> use unattached/clean browser. See [[attached-session-csp-blocking]].
 - Job detail URLs: `.../CANDIDATEPORTAL/jobs/<id>` (4-digit, e.g. 1266). JD footer shows `Req# <n>`.
 - Keyword filter is `?searchText=<q>` appended to the CANDIDATEPORTAL root (NOT `/jobs?searchText=`, which 404s). searchText matches JD body text, so it returns false positives.
 - Small board (~8-9 open reqs as of 2026-08). Pagination shows page count as a bare digit near the bottom.

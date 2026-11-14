@@ -1,14 +1,12 @@
-- [Edge CDP attach requires remote debugging enabled](edge-attach-remote-debugging.md) — `attach --cdp=msedge` fails unless flag on in that Edge first.
+- [Browser CDP attach and remote debugging](browser-attach-remote-debugging.md) — attach via `--cdp=http://localhost:9222`; channel-name shortcuts fail; clean 404 on :9222 needs full restart.
 - [Indeed results reshuffle across reloads](indeed-results-reshuffle.md) — same URL returns different postings each load; capture all fields incl HREF in one pass.
 - [Indeed viewjob scrape extraction](indeed-scrape-extraction.md) — #jobDescriptionText body; apply link is button not <a>; Posted age via "Original Posting: date".
 - [LinkedIn jobview scrape extraction](linkedin-jobview-extraction.md) — eval #JobDetails_AboutTheJob_<id> after expandable-text-button; "no longer accepting" = closed.
-- [Brave CDP port 9222 attach](brave-cdp-9222-attach.md) — operator's browser may be Brave; `attach --cdp=http://localhost:9222`; main.innerText grabs full LinkedIn job.
 - [Parallel batch session collisions](parallel-batch-session-collision.md) — unique `-s=<name>` per batch when sharing one CDP endpoint.
 - [Job-hunt kanban routing rubric](jobhunt-routing-rubric.md) — per-company note files get dated Log entries; never edit master board.
 - [Public Trust != security clearance trigger](public-trust-not-clearance-trigger.md) — Public Trust alone not disqualifying; only Secret/TS-SCI/Top Secret/Polygraph.
-- [WebFetch vs browser for listing re-checks](webfetch-vs-browser-for-listings.md) — WebFetch OK for Indeed open/closed+stack+pay; LinkedIn via WebFetch unreliable, use browser.
-- [Workday listing scrape](workday-listing-scrape.md) — WebFetch useless on Workday SPA; attached Brave can silently block bootstrap — use unattached browser.
-- [Attached-session CSP blocking (general)](attached-session-csp-blocking.md) — operator's attached Edge/Brave extension injects CSP blocking first-party JS; use unattached browser.
+- [Workday listing scrape](workday-listing-scrape.md) — WebFetch useless on Workday SPA; attached session can silently block bootstrap — use unattached browser.
+- [Attached-session CSP blocking (general)](attached-session-csp-blocking.md) — operator's attached extension injects CSP blocking first-party JS; use unattached browser.
 - [playwright close vs detach on attached session](playwright-close-vs-detach-attached-session.md) — always `detach` an attached CDP session, never `close`.
 - [playwright-cli tab-close/tab-select syntax](playwright-cli-tab-close-syntax.md) — positional index arg, not --index=N; re-list before every close, close highest-first.
 - [playwright-cli URLs with & on Windows](playwright-cli-urls-with-ampersand.md) — use Bash tool + single-quoted URL; never PowerShell `--%` (can kill CDP session).
@@ -20,9 +18,7 @@
 - [LinkedIn digest weekly repost = new job ID](linkedin-digest-weekly-repost-new-id.md) — same alert re-lists role under fresh ID; old LinkedIn copy CLOSED while employer ATS OPEN.
 - [LinkedIn career-insights vs job-alert digest](linkedin-career-insights-vs-job-alert-digest.md) — "X hired roles near you" emails have no real postings.
 - [LinkedIn full description no expand needed](linkedin-full-description-no-expand-needed.md) — body.innerText on jobs/view returns full "About the job"; skip show-more.
-- [LinkedIn logged-out full JD](linkedin-loggedout-full-jd.md) — fresh unauth session on jobs/view/<id> still shows full JD, applicants, pay, age; CSP-block fallback.
-- [LinkedIn guest jobPosting API](linkedin-guest-jobposting-api.md) — /jobs-guest/jobs/api/jobPosting/<id> gives full JD + pay + closed-banner even for EXPIRED, no auth/CSP.
-- [Indeed status verification](indeed-status-verification.md) — check `"expired":true/false` JSON flag in outerHTML, not visible button/date; cts.indeed.com 403s automation.
+- [Indeed status verification](indeed-status-verification.md) — read liveness flags inside the attached live browser only.
 - [Indeed cts link stale redirect](indeed-cts-link-stale-redirect.md) — old cts.indeed.com link can silently redirect to unrelated job; verify landing title/company.
 - [Indeed pagead redirect links](indeed-pagead-redirect-links.md) — indeed.com/pagead/clk/dl resolves cleanly via goto; same-role diff-location can share JD text.
 - [Indeed pagead stale jrtk 404s](indeed-pagead-jrtk-stale-404.md) — stale jrtk token 404s as Whitelabel Error Page, no redirect; report as dead link.
@@ -113,5 +109,7 @@
 - [Wells Fargo account activity scrape](wellsfargo-account-activity-scrape.md) — tr[class*="transaction-row"]; ~300/page, wait for stable row count before Next; expand-row read-only; View receipt leaves site
 - [DocuSign rasterizer cache extraction](docusign-rasterizer-cache-extraction.md) — read signer-view pages behind ERSD modal via Page.enable + getResourceContent on RasterizerImage.aspx p=N GIFs
 - [GCP console 2SV block + automation tips](gcp-console-2sv-block.md) — 2SV required; chip inputs need type+Enter; scope table paging; redact GOCSPX from snapshots.
-- [Indeed blocked: attached-browser fallback](indeed-blocked-clean-browser-attach-fallback.md) — curl/unattached 403; attach 9222 tab-new works; non-ASCII mangling workaround.
 - [Indeed Not Found dead listing](indeed-notfound-dead-listing.md) — cts link landing on "Not Found | Indeed" = removed; confirm via bare viewjob?jk=.
+- [State of Colorado NEOGOV listing](state-of-colorado-neogov-listing.md) — paginate ?page=N with X-Requested-With; CCCS roles on hr.cccs.edu; guest API 404 = removed.
+- [Temporal careers = Ashby board slug `temporal`](temporal-ashby-board.md) — posting-api JSON w/ comp; GH/Lever 404; several parallel OSS Server reqs.
+- [TaskVerse LinkedIn aggregator reposter](taskverse-linkedin-aggregator-reposter.md) — posts end-client JDs (DS2/Boeing/CrowdStrike/Lockheed) as itself; taskverse.com unrelated.

@@ -14,4 +14,4 @@ When listing open tabs (e.g. via `playwright-cli tab-list` or the tab summary in
 - `linkedin.com/jobs/view/<id>/...` → it's actually a single posting page; title is reliable there.
 This applies generally to any SPA job board, but LinkedIn is the confirmed offender — be suspicious of tab titles on Indeed/Glassdoor/etc. too if something looks off (e.g. title says one company but URL is a generic search/listing path).
 
-See also [[edge-attach-remote-debugging]] for the rest of this session's connection-establishing notes.
+See also [[browser-attach-remote-debugging]] for the rest of this session's connection-establishing notes.

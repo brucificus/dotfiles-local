@@ -14,6 +14,8 @@
       "Bash(playwright-cli tab-select *)",
       "Bash(playwright-cli highlight *)",
       "Bash(playwright-cli attach --cdp=msedge)",
+      "Bash(playwright-cli attach --cdp=chrome)",
+      "Bash(playwright-cli attach --cdp=brave)",
       "Bash(playwright-cli attach --cdp=http://localhost:9222)",
       "Bash(playwright-cli detach *)",
       "Bash(playwright-cli list)",
@@ -52,5 +54,20 @@
       "**Org-specific CLIs**: None configured"
     ]
   },
-  "model": "sonnet"
+  "model": "sonnet",
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Bash|PowerShell|WebFetch",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python -I \"C:/Users/Bruce/.claude/hooks/block-indeed-linkedin-http.py\"",
+            "timeout": 10,
+            "statusMessage": "Checking Indeed/LinkedIn rule..."
+          }
+        ]
+      }
+    ]
+  }
 }

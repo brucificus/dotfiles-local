@@ -11,7 +11,7 @@ Crestron Electronics, Inc. careers.
   redirects to Dayforce: `jobs.dayforcehcm.com/en-US/crestron/candidateportal`
   (classic host was `globalus231.dayforcehcm.com/CandidatePortal/en-US/crestron/...`; it 301-bounces
   through www.dayforcehcm.com / wkdus261 / etc. — ignore, use the jobs.dayforcehcm.com Next.js board).
-- Board is Next.js/AntD. In the operator's ATTACHED Edge/Brave it hangs on "Loading" (CSP block,
+- Board is Next.js/AntD. In the operator's attached it hangs on "Loading" (CSP block,
   same as other Dayforce boards). Open an UNATTACHED `playwright-cli -s=clean open` session — renders fine.
 - curl gets 403 "Forbidden" on both the pages and the search API
   (`/api/geo/crestron/jobposting/search`, POST) even with browser headers; fetch from inside the

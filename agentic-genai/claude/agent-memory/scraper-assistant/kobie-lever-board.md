@@ -23,4 +23,4 @@ ATS = **Lever**, slug **kobie**.
 "Senior Software Engineer" (remote US, Java/Spring/Angular loyalty platform) =
 Lever id `a6035606-b219-4736-9fc1-d4871ba8a84c`, created 2025-10-01, nominal loc
 St. Petersburg FL, allLocations includes Minneapolis MN (matches the LinkedIn
-repost's nominal location). See [[linkedin-guest-jobposting-api]], [[lever-postings-api]].
+repost's nominal location). See [[lever-postings-api]].

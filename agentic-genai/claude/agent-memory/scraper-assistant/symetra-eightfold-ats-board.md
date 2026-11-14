@@ -13,4 +13,4 @@ Symetra Financial Corporation careers run on Eightfold, not Workday.
 - Listing search: `https://symetra.eightfold.ai/api/apply/v2/jobs?domain=symetra.com&query=<terms>&num=50&start=0&sort_by=relevance` — `positions[]` each has `display_job_id`, `name`, `location`, `t_create`. If a req's short id shows here it is still open.
 - All eng roles list `location: "USA"` / `locations: ["USA"]` (remote-first company with WA HQ); no city granularity in API.
 
-Related: [[attached-session-csp-blocking]], [[linkedin-guest-jobposting-api]]
+Related: [[attached-session-csp-blocking]]

@@ -14,7 +14,7 @@ Cross River / Cross River Bank (fintech infra / BaaS, Fort Lee NJ) careers.
 - Employer site careers.crossriver.com/careers#careers renders the board via a
   JS embed (greenhouse.io/embed/job_board/js?for=crossriverbank). The
   crossriver.com/greenhouse?gh_jid=<id> "See Job Post" page is CSP-blocked /
-  non-rendering in the attached Edge session (60+ console errors, only nav chrome
+  non-rendering in the attached session (60+ console errors, only nav UI
   shows) - use the boards-api JSON instead. The slug string is recoverable from
   that page's HTML (`for=crossriverbank`).
 - Detail JSON gives: requisition_id (short, e.g. "1479"), first_published,

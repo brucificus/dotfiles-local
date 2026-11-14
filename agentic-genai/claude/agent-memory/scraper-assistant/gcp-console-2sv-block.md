@@ -6,7 +6,7 @@ metadata:
 ---
 
 - console.cloud.google.com for bruce.markham@gmail.com (authuser=1 in the 9222 browser; u/0 is illuminus86@gmail.com) showed "Google Cloud access blocked ... enforce 2-step verification (2SV)" on resource-manager pages (dashboard project selector still renders). Fix is user-only: enable 2SV at myaccount.google.com/security, wait a few minutes, refresh. Treat as NEEDS USER AUTH; check this first before any GCP setup work.
-- The 2026-10-12 attach: `--cdp=msedge` timed out after ws connected; `--cdp=http://localhost:9222` (Chrome/155 UA) worked.
+- The 2026-10-12 attach: a channel-name `--cdp=` shortcut timed out after ws connected; `--cdp=http://localhost:9222` (browser/155 UA) worked.
 - playwright-cli writes `.playwright-cli/` (page-*.yml, console-*.log) into the shell cwd. When the task says "don't edit other files", run commands from the scratchpad dir from the start (rm of the stray dir later was denied by the permission classifier). See [[playwright-cli-tab-close-syntax]].
 
 **GCP console automation tips (2026-10-12, pi-agent-mcp setup):**

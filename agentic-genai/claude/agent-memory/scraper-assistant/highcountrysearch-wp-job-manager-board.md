@@ -12,7 +12,7 @@ comparison.
 **Board platform:** WordPress + "WP Job Manager" plugin.
 - Public listing page: `https://highcountrysearch.com/opportunities/` — uses AJAX filters
   (`wp-content/plugins/wp-job-manager/assets/dist/js/ajax-filters.js`). This JS is **CSP-blocked
-  in the operator's attached Edge/Brave session** (see [[attached-session-csp-blocking]]) — the
+  in the operator's attached session** (see [[attached-session-csp-blocking]]) — the
   page renders "Your browser does not support JavaScript" placeholder. Use a **clean unattached
   browser** (`playwright-cli -s=clean open ...`) — renders the card list fine.
 - Job detail URL pattern: `https://highcountrysearch.com/job/<slug>/` (slug IS the identifier;

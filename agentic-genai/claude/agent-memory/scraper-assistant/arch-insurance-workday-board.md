@@ -13,6 +13,6 @@ Arch Insurance Group Inc. / Arch Capital careers run on **Workday**, tenant `arc
 - CXS detail API: GET https://archgroup.wd1.myworkdayjobs.com/wday/cxs/archgroup/Careers/job/<externalPath>  -> jobPostingInfo has jobReqId, jobDescription (HTML), location, additionalLocations, startDate, canApply, posted.
 - The internal Arch "job code" (e.g. 14400) is buried as a bare number near the end of jobDescription HTML, distinct from the Workday ReqID.
 
-Per [[workday-cxs-jobs-api]]: attached Brave/Edge session and WebFetch both 403 on Workday. Use an **unattached** extension-free browser; navigate to the Careers domain first, then `fetch()` the CXS endpoints same-origin (fetch from about:blank fails CORS).
+Per [[workday-cxs-jobs-api]]: attached session and WebFetch both 403 on Workday. Use an **unattached** extension-free browser; navigate to the Careers domain first, then `fetch()` the CXS endpoints same-origin (fetch from about:blank fails CORS).
 
 CXS `searchText` is fuzzy/low-precision (a query for "C#" returned 168 mostly-unrelated hits). To enumerate roles by tech stack, filter titles to real SWE roles, fetch each detail, and regex the description yourself.

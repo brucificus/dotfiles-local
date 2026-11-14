@@ -5,7 +5,7 @@ metadata:
   type: reference
 ---
 
-Wells Fargo Online (connect.secure.wellsfargo.com, hash `#/accounts/home/accountdetails`), learned 2026-09-25 on a CDP-attached Chrome at localhost:9222.
+Wells Fargo Online (connect.secure.wellsfargo.com, hash `#/accounts/home/accountdetails`), learned 2026-09-25 on a CDP-attached at localhost:9222.
 
 - The account holder banner said "Welcome, DANIEL". The operator's legal first name is Daniel, and he goes by Bruce (Bruce Markham). This is not a different person.
 - Transaction rows: `tr[class*="transaction-row"]`. The td cells after the expander are Date | Description | Deposits/Credits | Withdrawals/Debits | Ending Daily Balance. The balance appears only on the first-listed (last-posted) row of each day.

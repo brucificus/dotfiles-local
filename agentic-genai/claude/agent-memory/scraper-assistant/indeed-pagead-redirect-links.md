@@ -5,7 +5,7 @@ metadata:
   type: reference
 ---
 
-Indeed "jobi2a_multijob" email redirect links (`indeed.com/pagead/clk/dl?...&jrtk=...&ad=...`) resolve directly to `indeed.com/viewjob?jk=<jobkey>` when navigated with `playwright-cli goto` on an attached Edge session — no interstitial, no block, no login wall observed (unlike `cts.indeed.com` tracked links, see [[indeed-cts-link-stale-redirect]] and [[indeed-status-verification]]). Same extraction approach as [[indeed-scrape-extraction]] applies: `#jobDescriptionText` innerText for body, `"expired":true/false` regex on outerHTML for liveness. Same-title/company postings at different locations can have byte-identical `#jobDescriptionText` — worth diffing before assuming a copy-paste error.
+Indeed "jobi2a_multijob" email redirect links (`indeed.com/pagead/clk/dl?...&jrtk=...&ad=...`) resolve directly to `indeed.com/viewjob?jk=<jobkey>` when navigated with `playwright-cli goto` on an attached session — no interstitial, no block, no login wall observed (unlike `cts.indeed.com` tracked links, see [[indeed-cts-link-stale-redirect]] and [[indeed-status-verification]]). Same extraction approach as [[indeed-scrape-extraction]] applies: `#jobDescriptionText` innerText for body, `"expired":true/false` regex on outerHTML for liveness. Same-title/company postings at different locations can have byte-identical `#jobDescriptionText` — worth diffing before assuming a copy-paste error.
 
 **Why:** Confirms this specific redirect family is safe to navigate directly for verbatim description + status checks, unlike cts.indeed.com links which can 403 or silently misredirect.
 

@@ -9,7 +9,7 @@ NSA and the wider Intelligence Community post jobs on `apply.intelligencecareers
 ("IC Candidate Portal", an Angular SPA). The LinkedIn company page name
 "CNSS - National Security Systems" maps to this employer; real hiring agency is NSA.
 
-**The SPA renders a blank `<body>` in the operator's attached Brave/Edge session**
+**The SPA renders a blank `<body>` in the operator's attached session**
 (same attached-session CSP blocking as [[attached-session-csp-blocking]]). Don't wait
 on it. Hit the JSON API directly:
 

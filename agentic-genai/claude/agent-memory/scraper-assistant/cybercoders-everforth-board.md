@@ -7,7 +7,7 @@ metadata:
 
 CyberCoders is a staffing agency (rebranded "Everforth CyberCoders", NYSE: EFOR). Their public board at cybercoders.com is a self-hosted Vite/React SPA.
 
-**Attached session is CSP-blocked**: the operator's browser extension (id `jjhefcfhmnkfeepcpnilbbkaadhngkbi`) injects a CSP with `script-src-elem 'none'` that blocks `/assets/index.*.js`, so `document.body.innerText` is empty. Use a clean unattached browser (`playwright-cli -s=clean open --browser=chrome`).
+**Attached session is CSP-blocked**: the operator's browser extension (id `jjhefcfhmnkfeepcpnilbbkaadhngkbi`) injects a CSP with `script-src-elem 'none'` that blocks `/assets/index.*.js`, so `document.body.innerText` is empty. Use a clean unattached browser (`playwright-cli -s=clean open <url>`).
 
 **Resolve a specific req by JobID**: JD text shows `JobID: linkedin : NNG-1990136L595`. The numeric middle chunk (`1990136`) is the job id. `https://www.cybercoders.com/principal-engineer-job-<num>` redirects to `https://www.cybercoders.com/job-detail/<num>`. A dead req renders "This Job is No Longer Available", no Job ID value, "last updated on Invalid date", no Apply button. A live req shows an "Apply Now" button + real posted date + ld+json JobPosting.
 

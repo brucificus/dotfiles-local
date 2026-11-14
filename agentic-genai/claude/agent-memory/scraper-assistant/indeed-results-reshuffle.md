@@ -16,4 +16,4 @@ Indeed's job search results (e.g. `indeed.com/jobs?q=&l=...&start=N`) are NOT de
 
 **Decoy job keys:** watch for `jk` values that are an obviously sequential/placeholder hex pattern (e.g. `456789abcdef0123`, `123456789abcdef0`, `789abcdef0123456`) appearing as a duplicate of a real card's title+company. These look like Indeed-injected decoy values on duplicate/ad slots, not real job keys — prefer the first non-sequential-looking jk when a title+company pair appears twice.
 
-Related: [[edge-attach-remote-debugging]]
+Related: [[browser-attach-remote-debugging]]
