@@ -23,4 +23,5 @@ if (-not $IsWindows) {
 
 Get-Process msedge -ErrorAction SilentlyContinue | Stop-Process -Force
 
+throw "NotImplemented: MSEdge remote debugging requires a work-around to start with a non-default user data directory. See: https://learn.microsoft.com/en-us/answers/questions/5976829/microsoft-edge-remote-debugging-is-not-working-whe"
 & $EdgePath --remote-debugging-port=$Port --user-data-dir="$env:LOCALAPPDATA\Microsoft\Edge\User Data"
