@@ -6,9 +6,9 @@
       "sourceType": "github",
       "sourceUrl": "https://github.com/microsoft/azure-skills.git",
       "skillPath": ".github/plugins/azure-skills/skills/microsoft-foundry/SKILL.md",
-      "skillFolderHash": "15b425217b643229a34baf34eb1def65bb637308",
+      "skillFolderHash": "9ed1b04e9f1e37e30e44679ae9a1ce27329577e5",
       "installedAt": "2026-06-28T22:50:27.812Z",
-      "updatedAt": "2026-10-29T00:31:27.413Z"
+      "updatedAt": "2026-11-14T17:23:15.804Z"
     },
     "codebase-design": {
       "source": "mattpocock/skills",
