@@ -32,6 +32,15 @@
     ~/.claude/:
       glob: true
       path: "agentic-genai/claude/*"
+      exclude: ["agentic-genai/claude/agent-memor*"]
+    # Agent memories are private, so they live in OneDrive rather than this repo.
+    # One link per agent; an agent without a link here keeps its memory local.
+    ~/.claude/agent-memory/employment-counselor:
+      path: "~/OneDrive/Personal/Roaming/Agent Memory/employment-counselor"
+    ~/.claude/agent-memory/obsidian-assistant:
+      path: "~/OneDrive/Personal/Roaming/Agent Memory/obsidian-assistant"
+    ~/.claude/agent-memory/scraper-assistant:
+      path: "~/OneDrive/Personal/Roaming/Agent Memory/scraper-assistant"
     ~/.config/:
       glob: true
       path: "config/*"
