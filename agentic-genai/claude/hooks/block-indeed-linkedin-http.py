@@ -12,7 +12,12 @@ from urllib.parse import urlparse
 SITE = re.compile(r"(?:^|[^a-z0-9])(?:[a-z0-9-]+\.)*(?:indeed|linkedin)\.com\b|\blnkd\.in\b", re.I)
 FETCHER = re.compile(
     r"\bcurl(?:\.exe)?\b|\bwget\b|\bInvoke-WebRequest\b|\bInvoke-RestMethod\b|\biwr\b|\birm\b"
-    r"|\brequests\.|\burllib\b|\bhttpx\b|\bhttp\.client\b|\baiohttp\b|Net\.WebClient|HttpClient"
+    # Libraries: match request-making use only. Parsing helpers (urllib.parse) and
+    # prose such as "handles requests." in card text must not count.
+    r"|\brequests\.(?:get|post|put|patch|delete|head|options|request|session)\b"
+    r"|\bimport\s+requests\b|\bfrom\s+requests\s+import\b"
+    r"|\burllib\.request\b|\bfrom\s+urllib\s+import\s+[^\n;]*\brequest\b|\burllib[23]\b|\burlopen\b"
+    r"|\bhttpx\b|\bhttp\.client\b|\baiohttp\b|Net\.WebClient|HttpClient"
     r"|\bfetch\s*\(|node-fetch|\bhttpie\b|\bhttp\s+(?:get|post)\b|\bxh\b",
     re.I,
 )
